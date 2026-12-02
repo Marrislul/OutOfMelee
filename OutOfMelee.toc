@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Out of Melee
 ## Notes: Shows a "!" when your target is out of melee range.
 ## Author: Marris
